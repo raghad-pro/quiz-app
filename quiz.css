@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+  padding: 0%;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: Tahoma, Arial;
+  height: 100vh;
+}
+
+.container {
+  background-color: #eee;
+  width: 80%;
+  margin: 30px auto;
+  padding: 10px;
+}
+.container .header {
+  width: 97%;
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin: 10px auto;
+  padding: 15px;
+}
+.container .question {
+  background-color: #fff;
+  margin: 10px;
+  padding: 15px;
+}
+
+.container .question h2 {
+  margin: 0;
+  padding-bottom: 15px;
+}
+.answers {
+  padding: 0px;
+  background-color: #eee;
+}
+.answer {
+  padding: 10px 15px;
+  margin-bottom: 10px;
+}
+.answer:not(:last-child) {
+  border-bottom: 1px solid rgb(227, 225, 225);
+}
+.answer input:checked + label {
+  color: rgb(25, 170, 218);
+}
+label {
+  color: rgb(183, 181, 181);
+  cursor: pointer;
+  font-weight: bold;
+}
+button {
+  width: 97%;
+  padding: 10px;
+  color: white;
+  background-color: rgb(25, 170, 218);
+  border-radius: 4px;
+  border: none;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0px auto;
+  cursor: pointer;
+}
+.end {
+  width: 97%;
+  display: flex;
+  background-color: #fff;
+  margin: 10px auto;
+  align-items: center;
+}
+.end .spans {
+  width: 97%;
+  padding: 15px;
+  margin: 10px 0px;
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.end .spans span {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #eee;
+  margin-right: 5px;
+}
+.end .spans span.on {
+  background-color: rgb(25, 170, 218);
+}
+.timer {
+  display: flex;
+  margin-right: 10px;
+}
+.results {
+  width: 98%;
+  background-color: white;
+  margin: 5px auto;
+  padding: 15px;
+
+  display: none;
+}
+.results span {
+  font-weight: bold;
+}
+.results span.perfect {
+  color: rgb(25, 170, 218);
+}
+.results span.bad {
+  color: red;
+}
+.results span.mediam {
+  color: green;
+}
