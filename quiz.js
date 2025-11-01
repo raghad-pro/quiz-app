@@ -129,13 +129,13 @@ function showResults(count) {
     document.querySelector(".results").style.display = "block";
     if (rightAnswer === count) {
       result.classList.add("perfect");
-      result.textContent = "Perfect";
+      result.textContent = `Perfect , ${rightAnswer} from ${count}`;
     } else if (rightAnswer > count / 2 && rightAnswer < count) {
       result.classList.add("good");
-      result.textContent = "Good";
+      result.textContent = `Good , ${rightAnswer} from ${count}`;
     } else {
       result.classList.add("bad");
-      result.textContent = "Bad";
+      result.textContent = `Bad , ${rightAnswer} from ${count}`;
     }
   }
 }
